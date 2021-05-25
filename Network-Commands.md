@@ -31,7 +31,15 @@ The block controller is responsible for handling all one-way and bi-directional 
 
 ## Detector `detector`
 
+| Command | Data Format | Action |
+| ------------- | ------------- | ------------- |
+| triggerRelease | detectorID | Authorises a detector to release a given train (does not notify the block controller) |
+
 ## Depot Release `depotRelease`
+
+| Command | Data Format | Action |
+| ------------- | ------------- | ------------- |
+| dispatchTrain | trainID, serviceID | Releases a train from the given depot |
 
 ## Platform Display `platform`
 
