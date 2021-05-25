@@ -9,5 +9,21 @@ Every command consists of the following (some may be `nil` but this depends on t
 | command | The command type being issued, a string |
 | data | Information accompanying the command, usually a table |
 
-## Block Controller
+## Block Controller `oneway`
 The block controller is responsible for handling all one-way and bi-directional blocks on a network. There can be multiple block controllers, but each block on the network must have a unique blockID
+
+## Detector `detector`
+
+## Depot Release `depotRelease`
+
+## Platform Display `platform`
+
+## Tracking `tracker`
+
+## Dispatch `dispatch`
+
+## Station `station`
+
+## Network Controller `network`
+
+
